@@ -1,0 +1,162 @@
+
+<html>
+<head>
+<style>
+body{
+    background-color: #F4EBDD;
+}
+.container{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    grid-template-rows: 110px 280px 240px;
+    gap: 15px;
+}
+.nav{
+    grid-column: 1;
+    grid-row: 1;
+    background-color: #25a576;
+    color: #39705d;
+    text-align: center;
+    border-radius: 20px;
+    padding: 5px;
+}
+.nav h6{
+    margin: 5px;
+    font-size: 11px;
+}
+.nav a{
+    color: #ffffff;
+    text-decoration: none;
+}
+.header{
+    grid-column: 2 / 5;
+    grid-row: 1;
+    background-color: #F0B6A8;
+    color: #74443B;
+    text-align: center;
+    padding: 10px;
+    border-radius: 20px;
+}
+.sidebar{
+    grid-column: 1;
+    grid-row: 2 / 4;
+    background-color: #A8D5D1;
+    color: #315E64;
+    text-align: center;
+    padding: 10px;
+    border-radius: 20px;
+}
+.hero{
+    grid-column: 2 / 5;
+    grid-row: 2;
+    background-color: #B7A2CD;
+    color: #472856;
+    text-align: center;
+    padding: 15px;
+    border-radius: 20px;
+}
+.cards{
+    grid-column: 2 / 5;
+    grid-row: 3;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 15px;
+}
+.cards div{
+    background-color: #F2D19B;
+    color: #67401F;
+    text-align: center;
+    padding: 10px;
+    border-radius: 20px;
+}
+footer{
+    grid-column: 1 / 5;
+    background-color: #D69B78;
+    color: #67401F;
+    text-align: center;
+    padding: 10px;
+    margin-top: 15px;
+    border-radius: 20px;
+}
+h2{
+    font-size: 18px;
+}
+h3{
+    font-size: 12px;
+}
+h5{
+    font-size: 12px;
+}
+.sidebar img{
+    width: 170px;
+    height: 170px;
+    object-fit: contain;
+    border-radius: 15px;
+}
+.hero img{
+    width: 180px;
+    height: 110px;
+    object-fit: contain;
+    border-radius: 15px;
+}
+.cards img{
+    width: 100px;
+    height: 100px;
+    object-fit: contain;
+    border-radius: 10px;
+}
+</style>
+</head>
+<body>
+<div class="container">
+<div class="nav">
+    <h6><a href="index.html">Нүүр хуудас</a></h6>
+    <h6><a href="plot.html">Киноны үйл явдал</a></h6>
+    <h6><a href="earnings.html">Киноны орлого</a></h6>
+    <h6><a href="family.html">Дүрүүд</a></h6>
+</div>
+    <div class="header">
+        <h2>Энканто кино хэр их орлого олсон бэ?</h2>
+        <h3>Киноны төсөв болон дэлхий даяарх орлоготой танилцацгаая!</h3>
+    </div>
+    <div class="sidebar">
+        <h2>Энканто</h2>
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQBsgRFv1FcgeR_Qkz4A66p8MSSivvweiGBP5BNdFJPSdxERTT8uDsoHze6&s=10">
+        <h3>2021 онд нээлтээ хийсэн</h3>
+        <h3>Walt Disney Animation Studios-ийн бүтээл</h3>
+    </div>
+    <div class="hero">
+        <h2>Энканто киноны орлого</h2>
+        <h3>
+            Энканто кино 2021 оны 11-р сард нээлтээ хийсэн.
+            Кино анх кино театруудаар гарсан хугацаандаа
+            дэлхий даяар ойролцоогоор 256.8 сая ам.долларын
+            орлого олсон. Мөн Disney+ платформд гарсны
+            дараа улам алдартай болсон.
+        </h3>
+        <img src="https://www.pngall.com/wp-content/uploads/13/Encanto-PNG.png">
+    </div>
+    <div class="cards">
+        <div>
+            <h2>Киноны төсөв</h2>
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQZsgkqXPoLTlwHAiN2uJahw22OZ2v3s6F1qEN4CX4REL6M2KMBmnm5Qis&s=10">
+            <h3>Disney уг киног бүтээхэд ойролцоогоор 150 сая ам.доллар зарцуулсан.</h3>
+        </div>
+        <div>
+            <h2>Нээлтийн амралтын өдрийн орлого</h2>
+            <img src="https://playmakers.kff.kz/images/275AEF47-E84F-4956-AD5C-8C6BDF608C65-min.png">
+            <h3>АНУ болон Канадад нээлтийн амралтын өдрөөрөө ойролцоогоор 27.2 сая ам.долларын орлого олсон.</h3>
+        </div>
+        <div>
+            <h2>Дэлхий даяарх орлого</h2>
+            <img src="https://telinha.com.br/wp-content/uploads/2024/12/familiamadrigal-encanto.jpg">
+            <h3>Анх кино театруудаар гарсан хугацаандаа дэлхий даяар ойролцоогоор 256.8 сая ам.доллар олсон.</h3>
+        </div>
+    </div>
+</div>
+<footer>
+    <h2>Бидний танилцуулгыг үзсэнд баярлалаа!</h2>
+    <h5>Энканто (2021) | Киноны орлогын мэдээлэл</h5>
+</footer>
+</body>
+</html>

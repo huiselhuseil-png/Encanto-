@@ -1,0 +1,131 @@
+
+<html>
+<head>
+<style>
+body{
+    background-color: #F5E4C3;
+}
+.container{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    grid-template-rows: 110px 280px 240px;
+    gap: 15px;
+}
+.nav{
+    grid-column: 1;
+    grid-row: 1;
+    background-color: #25a576;
+    color: #39705d;
+    text-align: center;
+    border-radius: 20px;
+    padding: 5px;
+}
+
+.nav h6{
+    margin: 5px;
+    font-size: 11px;
+}
+
+.nav a{
+    color: #ffffff;
+    text-decoration: none;
+}
+.header{
+    grid-column: 2 / 5;
+    grid-row: 1;
+    background-color: #f4525d;
+    color: #6b3728;
+    text-align: center;
+    padding: 15px;
+    border-radius: 20px;
+}
+.sidebar{
+    grid-column: 1;
+    grid-row: 2 / 4;
+    background-color: #10b3b8;
+    color: #315e64;
+    text-align: center;
+    padding: 15px;
+    border-radius: 20px;
+}
+.hero{
+    grid-column: 2 / 5;
+    grid-row: 2;
+    background-color: #863eaa;
+    color: #472856;
+    text-align: center;
+    padding: 15px;
+    border-radius: 20px;
+}
+.cards{
+    grid-column: 2 / 5;
+    grid-row: 3;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 15px;
+}
+.cards div{
+    background-color: #ffb93f;
+    color: #67401F;
+    text-align: center;
+    padding: 15px;
+    border-radius: 20px;
+}
+footer {
+    grid-column: 1 / 5;
+    background-color: #e37d3a;
+    color: #815230;
+    text-align: center;
+    padding: 15px;
+    margin-top: 15px;
+    border-radius: 20px;
+}
+</style>
+</head>
+<body>
+<div class="container">
+<div class="nav">
+    <h6><a href="index.html">Нүүр хуудас</a></h6>
+    <h6><a href="plot.html">Киноны үйл явдал</a></h6>
+    <h6><a href="earnings.html">Киноны орлого</a></h6>
+    <h6><a href="family.html">Дүрүүд</a></h6>
+</div>
+<div class="header">
+    <h2>Энкантогийн ид шидийн ертөнцөд тавтай морил!</h2>
+    <h3>Гайхамшиг, ид шидээр дүүрэн ертөнц.</h3>
+</div>
+<div class="sidebar">
+    <h2>Та мэдэх үү?</h2>
+    <img src="https://i.pinimg.com/1200x/41/36/70/4136709ff090f4038d4d021239530dcd.jpg" width="300">
+    <h3>Нээлтээ хийсэн: 2021 он</h3>
+    <h3>Төрөл: Хөгжимт, уран зөгнөлт, анимейшн</h3>
+    <h3>Улс: Америкийн Нэгдсэн Улс</h3>
+</div>
+<div class="hero">
+    <h2>Энканто гэж юу вэ?</h2>
+    <img src="https://i.pinimg.com/736x/ef/47/b2/ef47b29507dbd8b1ab870e3b063ad448.jpg" width="150">
+    <h5>Энканто бол 2021 онд нээлтээ хийсэн Диснейн хөгжимт, уран зөгнөлт хүүхэлдэйн кино юм. Үйл явдал нь ид шид өдөр тутмын амьдралын нэг хэсэг болсон Колумб улсын үзэсгэлэнт тосгонд өрнөдөг. Энэхүү кино нь гэр бүл, өөрийгөө танин мэдэх, хайр болон өөрийгөө хүлээн зөвшөөрөхийн үнэ цэнийг харуулдаг.</h5>
+</div>
+<div class="cards">
+    <div>
+        <h2>Байршил</h2>
+        <h3>Уулсаар хүрээлэгдсэн, өнгөлөг Колумб тосгон.</h3>
+    </div>
+
+    <div>
+        <h2>Хөгжим</h2>
+        <h3>Лин-Мануэл Мирандагийн зохиосон дуунуудтай.</h3>
+    </div>
+
+    <div>
+        <h2>Гол санаа</h2>
+        <h3>Гэр бүл, эв нэгдэл болон өөрийн үнэ цэнийг ойлгох.</h3>
+    </div>
+</div>
+</div>
+<footer>
+    <h2>Энкантогийн ид шид</h2>
+    <h3>Гэр бүл бүр өөрийн гэсэн түүхтэй.</h3>
+</footer>
+</body>
+</html>
